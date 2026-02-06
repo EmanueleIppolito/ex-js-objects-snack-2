@@ -121,10 +121,13 @@ console log 1 : Anonymous Chef
 console log 2: Chef Hyur
 console log 3: Hyur's II
 console log 4: Hyur's II 
+
 Quanti oggetti sono stati creati in memoria durante l'esecuzione di questo codice?
 Sono stati creati 3 oggetti perché restaurant è stato clonato con l'operatore spread, 
 mentre maker e hamburger sono stati clonati con l'operatore spread, ma contengono ancora riferimenti 
-agli stessi oggetti in memoria.
+agli stessi oggetti in memoria. CORREZIONE SONO STATI CREATI 5 OGGETTI 
+perché abbiamo creato un nuovo oggetto restaurant, un nuovo oggetto secondBurger, 
+e un nuovo oggetto maker all'interno di secondBurger.
 
 
 const chef = {
@@ -151,6 +154,7 @@ const chef = {
 
 Qual è il metodo migliore per clonare l’oggetto chef, e perché?
 Il metodo migliore è structuredClone(chef) perché l'oggetto contiene funzioni e oggetti annidati.
+CORREZIONE: NON È POSSIBILE CLONARE L'OGGETTO SE NON UTILIZZANDO PIÙ VOLTE LO SPREAD OPERATOR.
 
 */
 
